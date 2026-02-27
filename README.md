@@ -131,7 +131,7 @@ Response `200 OK`
 
 #### Get all cron jobs
 ```
-GET /api/v1/cron?page=0&size=10
+GET /api/v1/cron?page=0&pageSize=10
 ```
 Returns paginated list(with page metadata) of cron jobs sorted by creation date descending.
 
